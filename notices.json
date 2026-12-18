@@ -33,11 +33,12 @@
       "active": true
     },
     {
-      "id": "test_badge_04",
+      "id": "test_badge_03",
       "icon": "🔔",
       "title": "Badge စမ်းသပ်ခြင်း",
       "message": "N စမ်းသပ်နေပါတယ်။",
       "category": "APP UPDATE",
       "active": true
+    }
   ]
 }
