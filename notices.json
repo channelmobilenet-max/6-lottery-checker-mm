@@ -4,15 +4,10 @@
       "id": "v106_notification_center",
       "icon": "🔔",
       "title": "Notification Center အသစ်",
-      "message": "FDGFGFGHRTRTGGRF အသစ်စစ်ဆေးရန်ကို နှိပ်ပြီး နောက်ဆုံးကြေညာချက်များ ရယူနိုင်ပါတယ်။",
+      "message": "Notification Center ကို သီးသန့် Page အဖြစ် ပြောင်းလဲထားပါတယ်။",
       "category": "APP UPDATE",
       "active": true
-    }
-  ]
-}
-
-{
-  "notices": [
+    },
     {
       "id": "test_badge_01",
       "icon": "🔔",
