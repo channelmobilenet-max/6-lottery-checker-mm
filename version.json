@@ -1,0 +1,14 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "apkUrl": "https://github.com/channelmobilenet-max/6-lottery-checker-mm/releases/download/v1.0.0/6LotteryCheckerMM-v1.0.0.apk",
+  "releaseNotes": [
+    "Premium Gaming Dashboard",
+    "Lucky Number Spin",
+    "Spin History and Statistics",
+    "Spin Sound Effects",
+    "Internet Connection Monitor",
+    "Notification Center"
+  ],
+  "forceUpdate": false
+}
