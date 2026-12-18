@@ -23,6 +23,14 @@
       "message": "NOTI Badge အသစ် စမ်းသပ်နေပါတယ်။",
       "category": "APP UPDATE",
       "active": true
+    },
+    {
+      "id": "test_badge_01",
+      "icon": "🔔",
+      "title": "Badge စမ်းသပ်ခြင်း",
+      "message": "N စမ်းသပ်နေပါတယ်။",
+      "category": "APP UPDATE",
+      "active": true
     }
   ]
 }
