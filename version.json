@@ -1,10 +1,11 @@
 {
-  "versionCode": 2,
-  "versionName": "1.0.1",
-  "apkUrl": "https://github.com/channelmobilenet-max/6-lottery-checker-mm/releases/download/v1.0.1/6LotteryCheckerMM-v1.0.1.apk",
+  "versionCode": 3,
+  "versionName": "1.0.2",
+  "apkUrl": "https://github.com/channelmobilenet-max/6-lottery-checker-mm/releases/download/v1.0.2/6LotteryCheckerMM-v1.0.2.apk",
   "releaseNotes": [
-    "6 Lottery Checker MM v1.0.1",
-    "Auto Update Checker"
+    "6 Lottery Checker MM v1.0.2",
+    "Fixed Release crash",
+    "Improved stability"
   ],
   "forceUpdate": false
 }
